@@ -1,9 +1,12 @@
 # Simon Says Game
 
+## Live Demo
+https://rifaz07.github.io/simon-says-game/
+
 ## Tech Stack
 - HTML
 - CSS
-- JavaScript
+- Vanilla JavaScript
 
 ## About
 This is a simple Simon Says memory game built using plain JavaScript.
